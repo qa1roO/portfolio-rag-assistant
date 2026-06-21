@@ -1,0 +1,20 @@
+[project]
+name = "ds-portfolio-assistant"
+version = "0.1.0"
+description = "RAG assistant for answering questions about a data scientist portfolio."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "langchain",
+    "langchain-chroma",
+    "langchain-huggingface",
+    "python-dotenv",
+    "uvicorn",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
